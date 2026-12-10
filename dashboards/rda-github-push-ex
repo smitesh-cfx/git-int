@@ -8,7 +8,7 @@
   "dashboard_type": "dashboard",
   "dashboard_folder": "default",
   "dashboard_style": "auto",
-  "stream": "rda_git_interaction_stream",
+  "stream": "rda_github_push_stream",
   "dashboard_filters": {
     "time_filter": true,
     "columns_filter": [
@@ -40,11 +40,11 @@
     ],
     "group_filters": [
       {
-        "stream": "rda_git_interaction_stream",
+        "stream": "rda_github_push_stream",
         "title": "Type",
         "duration_hours": 87600,
         "limit": 200,
-        "extra_filter": "event_type is 'commit_file'",
+        "extra_filter": null,
         "group_by": [
           "artifact_type"
         ],
@@ -54,11 +54,11 @@
         "type": "int"
       },
       {
-        "stream": "rda_git_interaction_stream",
+        "stream": "rda_github_push_stream",
         "title": "User",
         "duration_hours": 87600,
         "limit": 200,
-        "extra_filter": "event_type is 'commit_file'",
+        "extra_filter": null,
         "group_by": [
           "user"
         ],
@@ -76,12 +76,12 @@
         {
           "title": "RDA artifacts in GitHub",
           "widget_type": "github_push_details",
-          "widget_id": "126a5722"
+          "widget_id": "735c891f"
         },
         {
           "title": "RDA artifacts in GitHub",
           "widget_type": "tabular",
-          "stream": "rda_git_interaction_stream",
+          "stream": "rda_github_push_stream",
           "timebased": false,
           "remote_searchable": true,
           "remote_searchable_cols": [
@@ -90,7 +90,6 @@
             "file",
             "user"
           ],
-          "extra_filter": "event_type is 'commit_file'",
           "ts_column": "timestamp",
           "paginated": true,
           "height": 10,
@@ -165,12 +164,12 @@
         {
           "title": "RDA artifacts in GitHub",
           "widget_type": "github_push_details",
-          "widget_id": "126a5722"
+          "widget_id": "735c891f"
         },
         {
           "title": "RDA artifacts in GitHub",
           "widget_type": "tabular",
-          "stream": "rda_git_interaction_stream",
+          "stream": "rda_github_push_stream",
           "timebased": false,
           "remote_searchable": true,
           "remote_searchable_cols": [
@@ -179,7 +178,6 @@
             "file",
             "user"
           ],
-          "extra_filter": "event_type is 'commit_file'",
           "ts_column": "timestamp",
           "paginated": true,
           "height": 10,
