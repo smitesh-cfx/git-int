@@ -1,0 +1,13 @@
+{
+  "name": "rda_system_worker_logs",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "retention_days": 2,
+    "timestamp": "timestamp"
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream capturing worker pod log messages and events for debugging and operational monitoring",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-44c64cae-rda_system_worker_logs"
+}

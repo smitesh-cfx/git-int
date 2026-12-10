@@ -1,0 +1,11 @@
+{
+  "name": "oia-enriched-events",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "retention_days": 7,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-acb7a9fe-oia-enriched-events"
+}

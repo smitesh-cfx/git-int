@@ -1,0 +1,13 @@
+{
+  "name": "oia-ingestion-backlog",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "case_insensitive": true,
+    "unique_keys": [
+      "id"
+    ]
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-cc8ca83d-oia-ingestion-backlog"
+}

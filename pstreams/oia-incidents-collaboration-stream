@@ -1,0 +1,23 @@
+{
+  "name": "oia-incidents-collaboration-stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "messageid"
+    ],
+    "_mappings": {
+      "properties": {
+        "createdat": {
+          "type": "date"
+        },
+        "updatedat": {
+          "type": "date"
+        }
+      }
+    },
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-23f2f83a-oia-incidents-collaboration-stream"
+}

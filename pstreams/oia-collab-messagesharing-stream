@@ -1,0 +1,17 @@
+{
+  "name": "oia-collab-messagesharing-stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "_mappings": {
+      "properties": {
+        "shared_time": {
+          "type": "date"
+        }
+      }
+    },
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-dd91ac9f-oia-collab-messagesharing-stream"
+}

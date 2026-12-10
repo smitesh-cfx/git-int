@@ -1,0 +1,13 @@
+{
+  "name": "change_requests_stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "drop_columns": [],
+    "default_values": {},
+    "retention_days": 30,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-097c3582-change_requests_stream"
+}

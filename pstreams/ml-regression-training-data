@@ -1,0 +1,18 @@
+{
+  "name": "ml-regression-training-data",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "experimentName",
+      "jobName",
+      "versionName",
+      "pipelineType",
+      "train_timestamp"
+    ],
+    "retention_days": 365,
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-c85e3f10-ml-regression-training-data"
+}

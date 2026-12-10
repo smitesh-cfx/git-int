@@ -1,0 +1,15 @@
+{
+  "name": "cfx_bots_registry",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "unique_keys": [
+      "bot_name",
+      "version"
+    ]
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream storing dynamic bots, including the bot name, code, JSON schema and imports.",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-0287d7ed-cfx_bots_registry"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "oia-tools-descriptor",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "type",
+      "tool_id"
+    ],
+    "drop_columns": [],
+    "default_values": {},
+    "case_insensitive": true
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-b41ee019-oia-tools-descriptor"
+}

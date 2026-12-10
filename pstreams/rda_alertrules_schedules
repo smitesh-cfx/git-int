@@ -1,0 +1,14 @@
+{
+  "name": "rda_alertrules_schedules",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "system_defined": "yes",
+    "unique_keys": [
+      "name"
+    ]
+  },
+  "status": "Running",
+  "description": "System-defined persistent stream storing alert rules schedule details",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-803ce4c7-rda_alertrules_schedules"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "oia-external-tickets-debug",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "case_insensitive": true,
+    "retention_days": "1"
+  },
+  "status": "Running",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-a4017d7b-oia-external-tickets-debug"
+}
