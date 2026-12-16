@@ -1,0 +1,20 @@
+{
+  "name": "rda_loop_tool_runs",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [],
+    "system_defined": "no",
+    "_mappings": {
+      "properties": {
+        "start_time": {
+          "type": "date"
+        }
+      }
+    },
+    "retention_days": 60
+  },
+  "status": "Running",
+  "description": "",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-174452df-rda_loop_tool_runs"
+}
