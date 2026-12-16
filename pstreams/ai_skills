@@ -1,0 +1,14 @@
+{
+  "name": "ai_skills",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [],
+    "flatten_json": false,
+    "system_defined": "no",
+    "retention_days": 60
+  },
+  "status": "Running",
+  "description": "",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-b28bb56b-ai_skills"
+}
