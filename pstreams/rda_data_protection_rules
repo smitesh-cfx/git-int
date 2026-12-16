@@ -1,0 +1,15 @@
+{
+  "name": "rda_data_protection_rules",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "rule_type"
+    ],
+    "system_defined": "no",
+    "retention_days": 180
+  },
+  "status": "Running",
+  "description": "",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-467a8b6c-rda_data_protection_rules"
+}
