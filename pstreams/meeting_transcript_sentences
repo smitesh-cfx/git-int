@@ -1,0 +1,13 @@
+{
+  "name": "meeting_transcript_sentences",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [],
+    "system_defined": "no",
+    "retention_days": 60
+  },
+  "status": "Running",
+  "description": "",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-a9a99cb5-meeting_transcript_sentences"
+}
