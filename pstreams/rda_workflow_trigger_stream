@@ -1,0 +1,16 @@
+{
+  "name": "rda_workflow_trigger_stream",
+  "datastore_type": "OS",
+  "read_only": false,
+  "attrs": {
+    "unique_keys": [
+      "trigger_name",
+      "ai_project_name"
+    ],
+    "system_defined": "no",
+    "retention_days": 365
+  },
+  "status": "Running",
+  "description": "",
+  "index_name": "6aec7dca273245498e3c2eb277b86ddd-stream-c113c13a-rda_workflow_trigger_stream"
+}
